@@ -6,7 +6,7 @@ const TELEGRAM_BOT_TOKEN = "8013256747:AAF-spzLpUNdl6lKlNi9AKg7k2OxZYw6Z-k";
 const UNSPLASH_ACCESS_KEY = "JueARRZO7f389h5nmt-wLqKvDAVjteUIVoUWqrCPObA";
 
 // USERNAME GRUP (WAJIB JOIN)
-const REQUIRED_GROUP = "@ddosrevv";
+const REQUIRED_GROUP = "@botrev";
 
 // Daftar Admin
 const ADMIN_IDS = [8086581937];
